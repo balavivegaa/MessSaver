@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MessSaver — Vote. Save. Share. Sustain.</title>
+  <meta name="description" content="MessSaver connects students, hostel mess staff, and NGOs to prevent food waste, manage meals smarter, and share surplus food responsibly." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Top Navigation Bar -->
+    <header id="navbar" class="navbar"></header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer hidden" aria-hidden="true"></div>
+
+    <!-- Main Dynamic Content -->
+    <main id="main-content" class="main-content"></main>
+
+    <!-- Footer (shown on landing / public pages) -->
+    <footer id="footer" class="footer"></footer>
+  </div>
+
+  <!-- Auth / Info Modal Container -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div id="modal-container" class="modal-container"></div>
+  </div>
+
+  <!-- Toast Notification Stack -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts loaded sequentially for both http:// and file:// compatibility -->
+  <script src="js/illustrations.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/views/landing.js"></script>
+  <script src="js/views/student.js"></script>
+  <script src="js/views/staff.js"></script>
+  <script src="js/views/ngo.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
